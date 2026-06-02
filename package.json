@@ -1,0 +1,21 @@
+{
+  "name": "sinstart",
+  "version": "0.1.0",
+  "module": "index.ts",
+  "type": "module",
+  "description": "A reactive framework for building fast, modern, and scalable web applications with sinwan component-based architecture.",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5",
+    "sinwan": "^1.2.4"
+  },
+  "keywords": [
+    "sinwan",
+    "reactive",
+    "framework",
+    "web",
+    "applications"
+  ]
+}
